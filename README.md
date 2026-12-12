@@ -93,6 +93,18 @@ The application uses the following architecture:
 
 The project integrates the KeshavSoft `@keshavsoft/api-tree` npm package.
 
+KeshavSoft library used
+
+GitHub repository: https://github.com/keshavsoft/api-tree
+
+NPM package: https://www.npmjs.com/package/@keshavsoft/api-tree
+
+Installed version: 11.1.1
+
+Why this library was used:
+
+The @keshavsoft/api-tree library generates callable API routes from declarative route paths and a shared executor. It helps organize appointment operations such as registration, listing, state retrieval, calling and completion, reducing repetitive route-handler code.
+
 The API-tree is configured with five appointment operations:
 
 | API-tree route | Operation |
@@ -154,7 +166,7 @@ The following operations were tested:
 7. Completed an appointment and verified the Completed status.
 8. Verified that the current appointment was cleared after completion.
 9. Restarted the Node.js server.
-10. Retrieved the appointment records again and verified that all three test records remained saved.
+10. Retrieved the appointment records again and verified that all four test records remained saved.
 
 ## Limitations and Future Improvements
 
