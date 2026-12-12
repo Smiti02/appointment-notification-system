@@ -1,0 +1,46 @@
+{
+  "appointments": [
+    {
+      "id": "cf17a208-e99e-4c1e-b557-44c0aa7cd72f",
+      "appointmentNumber": "A004",
+      "name": "Neha Sharma",
+      "mobile": "9876543213",
+      "status": "Completed",
+      "createdAt": "2026-12-12T03:01:55.126Z",
+      "calledAt": "2026-12-12T03:02:45.590Z",
+      "completedAt": "2026-12-12T03:04:47.420Z"
+    },
+    {
+      "id": "57a5b393-3dd8-48b3-97ad-c6747e1ec85e",
+      "appointmentNumber": "A003",
+      "name": "Rahul Verma",
+      "mobile": "9876543212",
+      "status": "Completed",
+      "createdAt": "2026-12-12T02:35:30.990Z",
+      "calledAt": "2026-12-12T02:36:29.254Z",
+      "completedAt": "2026-12-12T02:37:34.374Z"
+    },
+    {
+      "id": "bde46ac6-6ac5-4365-a9da-16b91026ef88",
+      "appointmentNumber": "A002",
+      "name": "Priya Das",
+      "mobile": "9876543211",
+      "status": "Completed",
+      "createdAt": "2026-12-12T01:50:29.639Z",
+      "calledAt": "2026-12-12T01:56:57.665Z",
+      "completedAt": "2026-12-12T01:58:44.769Z"
+    },
+    {
+      "id": "f16e40fc-c612-4ffc-a911-472a0e22ae20",
+      "appointmentNumber": "A001",
+      "name": "Aarav Sharma",
+      "mobile": "9876543210",
+      "status": "Completed",
+      "createdAt": "2026-12-12T01:49:03.349Z",
+      "calledAt": "2026-12-12T01:52:55.858Z",
+      "completedAt": "2026-12-12T01:58:29.514Z"
+    }
+  ],
+  "currentAppointmentId": null,
+  "lastNumber": 4
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a43">
+  <title>CareQueue | Patient Display</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="display-body">
+  <header class="topbar display-topbar">
+    <a class="brand" href="/"><span class="brand-mark">+</span><span>CareQueue<small>APPOINTMENT MANAGEMENT</small></span></a>
+    <span class="live-pill"><i></i> LIVE QUEUE</span>
+  </header>
+  <main class="display-page">
+    <div class="display-intro"><p class="eyebrow">PLEASE PAY ATTENTION</p><h1>Now serving</h1><p>Kindly proceed to the doctor's room when your number is displayed.</p></div>
+    <section class="display-card" aria-live="polite">
+      <div class="display-card-top"><span><i></i> CURRENT APPOINTMENT</span><span id="displayStatus" class="status status-waiting">WAITING</span></div>
+      <div id="displayPatient" class="display-patient">
+        <div class="display-number">---</div><h2>Waiting for next patient</h2><p>Your appointment will appear here.</p>
+      </div>
+      <div class="display-card-bottom"><span>PLEASE BE READY</span><span id="lastUpdated">Connecting…</span></div>
+    </section>
+    <section class="display-help"><span class="speaker">♫</span><div><strong>Audio announcements enabled</strong><p>A chime plays when a new appointment is called. Keep this screen open.</p></div><button id="enableSound" class="sound-btn">Enable sound</button></section>
+    <a class="back-link" href="/">← Back to doctor dashboard</a>
+  </main>
+  <script src="/display.js"></script>
+</body>
+</html>

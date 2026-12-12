@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a43">
+  <title>CareQueue | Doctor Dashboard</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/"><span class="brand-mark">+</span><span>CareQueue<small>APPOINTMENT MANAGEMENT</small></span></a>
+    <nav><a class="active" href="/">Doctor Dashboard</a><a href="/display.html" target="_blank" rel="noopener">Display Screen ↗</a></nav>
+    <span class="live-pill"><i></i> SYSTEM ONLINE</span>
+  </header>
+
+  <main class="page">
+    <section class="page-heading">
+      <div><p class="eyebrow">CLINIC OPERATIONS</p><h1>Doctor Dashboard</h1><p class="muted">Register patients and manage today's appointment queue.</p></div>
+      <div class="date-chip" id="todayDate"></div>
+    </section>
+
+    <section class="stats">
+      <article class="stat-card"><span class="stat-icon blue">▤</span><div><p>Total appointments</p><strong id="totalCount">0</strong></div></article>
+      <article class="stat-card"><span class="stat-icon amber">◷</span><div><p>Waiting</p><strong id="waitingCount">0</strong></div></article>
+      <article class="stat-card"><span class="stat-icon green">✓</span><div><p>Completed</p><strong id="completedCount">0</strong></div></article>
+    </section>
+
+    <section class="dashboard-grid">
+      <article class="panel register-panel">
+        <div class="panel-heading"><div><p class="eyebrow">NEW PATIENT</p><h2>Register appointment</h2></div><span class="round-icon">＋</span></div>
+        <form id="registerForm">
+          <label for="patientName">Patient name</label>
+          <input id="patientName" name="name" type="text" placeholder="Enter patient's full name" minlength="2" maxlength="70" required>
+          <label for="patientMobile">Mobile number</label>
+          <input id="patientMobile" name="mobile" type="tel" placeholder="10-digit mobile number" inputmode="tel" required>
+          <button class="primary-btn full" type="submit">＋ Register patient</button>
+          <p class="form-note">An appointment number will be generated automatically.</p>
+        </form>
+        <div id="registerMessage" class="message" role="status"></div>
+      </article>
+
+      <article class="panel current-panel">
+        <div class="panel-heading"><div><p class="eyebrow">NOW SERVING</p><h2>Current appointment</h2></div><span class="live-tag"><i></i> LIVE</span></div>
+        <div id="currentAppointment" class="current-content">
+          <div class="empty-current"><span>◷</span><strong>No patient called</strong><p>Call an appointment to display it here.</p></div>
+        </div>
+        <a class="display-link" href="/display.html" target="_blank" rel="noopener">Open public display screen ↗</a>
+      </article>
+    </section>
+
+    <section class="panel queue-panel">
+      <div class="queue-heading"><div><p class="eyebrow">PATIENT MANAGEMENT</p><h2>Appointment queue</h2></div><span id="queueTotal" class="count-chip">0 patients</span></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>APPOINTMENT</th><th>PATIENT</th><th>MOBILE</th><th>REGISTERED</th><th>STATUS</th><th>ACTION</th></tr></thead>
+          <tbody id="appointmentRows"><tr><td colspan="6" class="table-empty">No appointments registered yet.</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+    <footer>CareQueue · Simple, reliable patient flow management</footer>
+  </main>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
